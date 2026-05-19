@@ -3,13 +3,16 @@ title: "Course overview"
 subtitle: "Spring 2026"
 ---
 
+[![](https://zenodo.org/badge/950674882.svg)](https://doi.org/10.5281/zenodo.20288211)
+
 On this website you will find all materials for sections taught by [Iain
 Moodie](https://portal.research.lu.se/en/persons/iain-moodie/) on the course
 [BIOB11](https://www.biologiutbildning.lu.se/utbildning/kurser/grundkurser/forsoksdesign-och-analys-biologer-biob11) at
 Lund University. All course communication should take place on [LU
 Canvas](https://canvas.education.lu.se/courses/39432). The full schedule for the spring 2026 version of the course is
 shown below. Previous versions of the course are archived as [releases on
-GitHub](https://github.com/irmoodie/biob11/releases).
+GitHub](https://github.com/irmoodie/biob11/releases) which are citable via
+[Zenodo](https://doi.org/10.5281/zenodo.20288211).
 
 ```{r}
 #| label: import

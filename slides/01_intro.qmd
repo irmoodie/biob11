@@ -73,11 +73,9 @@ Changes from pre-2025:
 - Doctoral student in the *Biodiversity & Evolution* division
 - Research integrates evolutionary biology into ecotoxicology
 - Course leader
-
 :::::
 ::::: {.column width="40%"}
 ![](images/iain.jpg){fig-alt="Headshot of Iain Moodie" fig-align="center" width="325"}
-
 :::::
 :::
 
@@ -89,11 +87,9 @@ Changes from pre-2025:
 ::::: {.column width="60%"}
 - Researcher in the *Functional Ecology* division
 - Researches migration in aquatic ecosystems
-
 :::::
 ::::: {.column width="40%"}
 ![](images/kaj.webp){fig-alt="Headshot of Kaj Hulthén" fig-align="center" width="375"}
-
 :::::
 :::
 
@@ -106,11 +102,9 @@ Changes from pre-2025:
 - Professor & Head of *Functional Ecology* division
 - Aquatic ecologist
 - Handles grades in Ladok
-
 :::::
 ::::: {.column width="40%"}
 ![](images/anders.webp){fig-alt="Headshot of Anders Nilsson" fig-align="center" width="325"}
-
 :::::
 :::
 
@@ -191,8 +185,7 @@ My opinion:
 ### How to contact us
 
 - Ask during the exercise sessions or at the end of lectures.
-- Email: iain.moodie\@biol.lu.se
-- Email: kaj.hulthen\@biol.lu.se
+- Email
 - [LU Canvas](https://canvas.education.lu.se/courses/39432)
 
 # Questions? {background-color="#015b58"}
