@@ -144,7 +144,7 @@ due_dates <-
     "2026-04-08" , "✅ [Seminar notes](https://canvas.education.lu.se/courses/39432/assignments/291068) <br> ⏰ 17:00" ,
     "2026-04-16" , "✅ [Exam](https://canvas.education.lu.se/courses/39432/assignments) <br> ⏰ 13:00"                ,
     "2026-04-17" , "✅ [Project proposal](https://canvas.education.lu.se/courses/39432/assignments/292325) <br> ⏰ 14:00"    ,
-    "2026-04-23" , "✅ [Project report](https://canvas.education.lu.se/courses/39432/assignments/292326) <br> ⏰ 15:00"
+    "2026-04-23" , "✅ [Project report](https://canvas.education.lu.se/courses/39432/assignments/292326) <br> ⏰ 13:00"
   ) |>
   mutate(date = lubridate::as_date(date))
 
