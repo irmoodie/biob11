@@ -1,5 +1,7 @@
+[![DOI](https://zenodo.org/badge/950674882.svg)](https://doi.org/10.5281/zenodo.20288211)
+
 This repo contains the course files and resources for *BIOB11: Experimental
-Design and Analysis for Biologists* (2025) organised as a quarto website. At the
+Design and Analysis for Biologists* organised as a quarto website. At the
 end of each semester, the site is archived via GitHub releases.
 
 The site makes use of [R for WebAssembly](https://github.com/r-wasm) to enable
