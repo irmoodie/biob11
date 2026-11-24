@@ -6,12 +6,12 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
 <link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/countdown-0.5.0/countdown.js"></script>
 <link href="../site_libs/quarto-contrib/countdown-0.5.0/countdown.css" rel="stylesheet"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.36">
+  <meta name="generator" content="quarto-1.10.18">
 
   <meta name="author" content="Iain R. Moodie">
   <title>BIOB11 – Data, plots and descriptive statistics</title>
@@ -24,10 +24,13 @@
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -165,7 +168,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Iain R. Moodie 
+Iain R. Moodie
 </div>
         <p class="quarto-title-affiliation">
             BIOB11 - Experimental design and analysis for biologists
@@ -5173,7 +5176,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZSwib3V0cHV0IjpmYWxz
 <ul>
 <li>You measure <em>enzyme activity</em> in different tissues (liver, kidney, muscle) from mice at <em>three</em> time points (0h, 24h, 48h). Each tissue sample from each mouse is measured <em>three</em> times (to check accuracy), with <em>absorbance values</em> recorded at 450nm and 600nm.</li>
 </ul>
-<div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
@@ -5188,7 +5191,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZSwib3V0cHV0IjpmYWxz
 <ul>
 <li>You conduct bird surveys across multiple sites over several months. For each survey, you record the <em>number of individuals of different species seen</em>, the <em>time spent surveying</em>, <em>weather conditions</em> (temperature, wind, cloud cover), and <em>habitat characteristics</em> (% tree cover, distance to water).</li>
 </ul>
-<div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
@@ -5203,7 +5206,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZSwib3V0cHV0IjpmYWxz
 <ul>
 <li>You collect health data from participants in an exercise intervention including their <em>age</em>, <em>height</em>, <em>weight</em> at baseline, <em>weight</em> after 6 months, <em>blood pressure</em> at baseline (systolic/diastolic), <em>blood pressure</em> after 6 months (systolic/diastolic), and whether they completed the <em>intervention</em> (yes/no).</li>
 </ul>
-<div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
@@ -6323,7 +6326,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZSwib3V0cHV0IjpmYWxz
 </div>
 </div>
 </div>
-<div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
@@ -7456,7 +7459,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZSwib3V0cHV0IjpmYWxz
 <h3 id="freqencies-bar-plot-4">Freqencies: <strong>bar plot</strong></h3>
 <p>What information does each format highlight? Which is easiest to read?</p>
 
-<img data-src="02_data_files/figure-revealjs/unnamed-chunk-15-1.png" width="1440" class="r-stretch"><div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<img data-src="02_data_files/figure-revealjs/unnamed-chunk-15-1.png" width="1440" class="r-stretch"><div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
@@ -7593,7 +7596,7 @@ eyJhdHRyIjp7ImVjaG8iOmZhbHNlLCJlZGl0IjpmYWxzZSwiZXZhbCI6dHJ1ZSwib3V0cHV0IjpmYWxz
 <h3 id="distributions-dotplots-vs-histograms-2">Distributions: <strong>dotplots vs histograms</strong></h3>
 <p><code>binwidth = 500</code></p>
 
-<img data-src="02_data_files/figure-revealjs/unnamed-chunk-23-1.png" width="960" class="r-stretch"><div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<img data-src="02_data_files/figure-revealjs/unnamed-chunk-23-1.png" width="960" class="r-stretch"><div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
@@ -8191,7 +8194,7 @@ CV = \frac{s}{\bar{x}}
 <h2>Relationships between variables</h2>
 <h3 id="how-to-quantify-relationships">How to quantify relationships?</h3>
 
-<img data-src="02_data_files/figure-revealjs/unnamed-chunk-56-1.png" width="480" class="r-stretch"><div id="timer_6d4ccc6a152a4903cfcc6c293dd41e77465c90f0" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
+<img data-src="02_data_files/figure-revealjs/unnamed-chunk-56-1.png" width="480" class="r-stretch"><div id="timer_3ac7b2856fe067ab7d159fe9b51bd3696204eab3" class="countdown" data-warn-when="0" data-update-every="1" data-play-sound="false" data-blink-colon="false" data-start-immediately="false" tabindex="0" style="right: 0;bottom: 0;">
   <div class="countdown-controls">
     <button class="countdown-bump-down">−</button>
     <button class="countdown-bump-up">+</button>
