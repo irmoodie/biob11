@@ -16,7 +16,7 @@ website:
 
   page-footer: 
     right:  "Built by [Iain R. Moodie](https://irmoodie.com) with [Quarto](https://quarto.org/)."
-    left: "Unless otherwise stated, all materials are under a [CC-BY-SA-4.0 License](https://creativecommons.org/licenses/by-sa/4.0/deed.en)"
+    left: "Unless otherwise stated, all materials are under a [CC BY-NC-SA 4.0 License](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)"
     background: "#8e61aa"
 
   sidebar: 
